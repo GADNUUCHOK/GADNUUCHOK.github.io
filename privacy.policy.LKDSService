@@ -1,131 +1,77 @@
-PRIVACY POLICY
-Mobile Application for Ticket Management and User Collaboration
+Privacy Policy
+for the LKDS Service mobile application
+Last updated November 26, 2026
 
-Effective Date: September 3, 2026
-Developer / Data Controller: LIFT-COMPLEKS DS, OOO
-Version: 1.0
-Applicability: Google Play Store & Apple App Store Guidelines Compliant
+  1 About the application and this Policy
+This Privacy Policy describes how personal data is processed when you use the LKDS Service mobile application for Android and iOS, its associated service, or contact support. The application is intended for authorized employees of organizations that maintain lift equipment, receive and carry out service requests, exchange comments and monitor work.
+The company responsible for the application is LIFT-COMPLEX DS, OOO, a limited liability company registered as Общество с ограниченной ответственностью «ЛИФТ-КОМПЛЕКС ДС» (the Company). The Company acts as the personal data controller for data whose purposes and means of processing it determines independently.
+The organization that provides a user with a work account determines which employees use the system, their access rights and the content of work records. Where the Company processes such data on that organization's behalf, the respective responsibilities are governed by the relevant agreement and applicable law. If the application connects to another organization's server, processing on that server is handled by its operator.
+This Policy covers information about application users, service request authors and assignees, contact persons and other individuals whose data has lawfully been entered into the work system. It does not replace the policies of the third-party services listed below.
 
-This Privacy Policy ("Policy") describes how LIFT-COMPLEKS DS, OOO ("Company", "we", "us", or "our") collects, uses, stores, shares, and protects your personal data when you use our mobile application (the "Application"). By accessing or using the Application, you agree to the collection and use of information in accordance with this Policy.
+  2 Company details
+Full legal name: Общество с ограниченной ответственностью «ЛИФТ-КОМПЛЕКС ДС» (LIFT-COMPLEX DS, OOO, a limited liability company).
+Taxpayer Identification Number (INN): 5401144062. Primary State Registration Number (OGRN): 1025400530539.
+Address: 25 Vostochnaya Street, Krasnoobsk, Novosibirsky District, Novosibirsk Oblast, 630501, Russia.
+Email for application and personal data inquiries: aaa@lkds.ru.
+Company websites: https://lkds.ru and https://lkds.net. The application's official service: https://service.lkds.ru.
 
+  3 Data we process and its purposes
+Access to the work system. Signing in requires the user's login and password, together with the server and organization details. The server provides the account identifier, display name, organization affiliation, roles, permissions and qualifications. This information is needed to verify access and provide the functions available to the user. Essential cookies maintain the authenticated session.
+Service requests and work. The system processes site and lift details, the site's address and coordinates, the type and description of a service request, notes, author and assignee details, comments, reasons for and history of status changes, and the dates and times of actions. Requests for passenger assistance may include the number of passengers, an emergency contact and instructions. This information is used to organize maintenance, communicate about the request and record completed work. Equipment addresses and technical specifications constitute personal data to the extent that they identify an individual.
+Activity history. Depending on the server's functions and the user's access rights, the system processes information about who initiated an action, when it took place, the record affected, the outcome and changes to data. This is necessary to monitor service requests, establish responsibilities and resolve disputes.
+User location. With the user's permission, the application obtains the device's precise or approximate location, depending on the selected system settings, to display the user's position on the open map in relation to service sites. Coordinates are used only for this function: they are not sent to the Company's operational server or saved in a movement history. When loading the map around the user, the map provider may identify the approximate geographic area from map tile requests, as described in section 6.
+Notifications. Notification delivery uses a random application installation identifier, the device platform and a delivery token. These are linked to the current account and its work context. A message may contain a title, body text and identifiers for a service request, event, account, organization and server. External notification services are described in section 6.
+Network and technical information. When the application contacts a server, the receiving infrastructure obtains the IP address and technical parameters of the network request. The application processes request results and errors to maintain the connection and display understandable messages. The application version is used to check whether an update is available. Work session cookies, the login and the password are not added to requests for the public update list.
+Support inquiries. When a user writes to the Company, it processes the sender's address, the contact details provided, the contents of the inquiry and any materials voluntarily supplied. These are used to respond and resolve the reported issue. Users should not send passwords or information unrelated to the inquiry to support.
+Data is received from the user, their organization, the connected operational server, the operating system and the notification delivery services used. When entering information about another individual, the user and their organization must have a lawful basis for that disclosure and limit the information to what is necessary for the service request.
 
-1. DATA CONTROLLER AND CONTACT INFORMATION
+  4 Legal grounds and processing methods
+Processing is subject to Russian Federal Law No. 152-FZ of July 27, 2006, On Personal Data. Depending on the relationship with the data subject, the legal basis may be the performance of a contract to which the individual is a party, beneficiary or guarantor, compliance with legal obligations, the individual's consent, or another basis expressly provided by law. For work data supplied by an organization, the basis for processing and, where necessary, the instructions for processing on its behalf are determined with regard to that organization's relationship with the data subject.
+Where consent is required for a particular type of processing, it is obtained separately. Using the application or reading this Policy does not replace that consent. Operating system permission to display notifications or access location is also not blanket consent to the processing of personal data.
+Processing is primarily automated and includes receiving, recording, organizing, storing, updating, retrieving and using data, providing access to authorized recipients, blocking, deleting and destroying data. Company employees may be involved in handling inquiries.
 
-The legal entity responsible for processing your personal data (the Data Controller) is:
+  5 On-device data and permissions
+Sign-in form fields, including the password, are automatically saved as they are entered in the platform's secure storage so that the form can be restored when the application is next opened. Passwords and session cookies use Android's secure mechanisms and Keychain on iOS. Ordinary local settings contain the service address, the selected connection settings, the language, the application icon and notification preferences.
+Signing out ends the session but does not delete the account, work history or saved sign-in fields. After signing out, the user can manually change or clear the form fields for the current connection. Clearing these fields does not delete all data for other saved connections. Uninstalling the application is not a request to delete server data; whether secure records and backups remain on the device depends on the platform.
+The current version of the application does not request access to the microphone, camera, address book, photos, SMS messages or call history. The emergency contact phone number is entered manually.
+Location access is requested when the user uses the function that displays their position on the map, and is available only with the user's permission. Permission can be declined or revoked in the application's system settings; where supported, approximate location can be selected instead of precise location. Without permission, the user's position is not displayed, but service requests and the map of service sites remain available. Location is used while the map is open; the application does not track location in the background or maintain a movement history.
+The application does not use advertising SDKs or the device's advertising identifier. No separate SDKs for behavioral analytics or automatic crash reporting are integrated. This does not exclude technical processing of network requests by the operational server and external services.
 
-Company Name: LIFT-COMPLEKS DS, OOO
-Registered Address: Vostochnaya St, 25, Krasnoobsk, Novosibirsk Oblast, 630501, Russia
-Official Website: https://lkds.net/
-Support & Privacy Email: aaa@lkds.ru
+  6 Notifications and external services
+Push notification delivery. The application uses Google's Firebase Cloud Messaging and, on iOS, Apple Push Notification service. After notifications are enabled and system permission is checked, the application registers a delivery token with the operational server. The user's choice may be restored on subsequent launches. Delivery services process tokens and installation identifiers, notification content and technical information needed for delivery and operation of the service. Depending on the platform, this includes the IP address, device model, operating system and application versions, language and time zone.
+Notifications may contain work information. Whether they appear on the lock screen depends on the phone's settings. Users can disable notification registration through Profile → Push notifications → Disable notifications, and can separately restrict their display in the operating system settings. If a network error occurs, another attempt may be needed to complete the disabling process. Revoking a delivery token is not equivalent to deleting all technical data held by Google or Apple.
+Information about Firebase: https://firebase.google.com/support/privacy. Apple's Privacy Policy: https://www.apple.com/legal/privacy/.
+OpenStreetMap maps. To display service sites and, with permission, the user's position, the application downloads map tiles from OpenStreetMap Foundation servers. The provider receives the IP address, request parameters, application identifier and tile numbers, which identify the area being viewed. When the map shows the area around the user, these requests may indirectly reveal the approximate area of their location. Work system sign-in credentials are not added to map requests. The provider's Privacy Policy: https://osmfoundation.org/wiki/Privacy_Policy.
+Address search. At the user's request, the application sends the entered address to the Android or iOS system geocoding service; the coordinates of a located site may also be sent to refine the result. The service provider depends on the platform and device. Results are temporarily cached in the application's memory. This search does not require access to the phone's current location.
+External links. The application's store page is opened at the user's request. Further processing in the service that is opened is governed by its provider's policies.
 
+  7 Who has access to data
+Work records are accessible to users and administrators of the connected system within their assigned roles, organization and permissions. This is necessary to assign staff, carry out service requests and monitor maintenance. If the Company engages processors to act on its behalf, their access must be limited to the tasks and terms of the relevant processing instructions.
+Data needed for notifications, maps and address searches is provided to the services listed in section 6. Information may be disclosed to public authorities where there is a legal basis and only to the extent necessary. The Company does not sell personal data or disclose it for third-party advertising.
 
-2. INFORMATION WE COLLECT AND PURPOSES OF PROCESSING
+  8 Data location and retention
+The operational server service.lkds.ru is located in the Russian Federation. This does not mean that all processing by external services takes place in Russia: Google, Apple and OpenStreetMap use international infrastructure, so data associated with their functions may be processed abroad. Legal requirements on cross-border data transfers apply to such processing. The location and processing arrangements of another selected server are determined by its operator.
+As of the date of this Policy, there is no fixed automatic deletion period for service requests, the activity log or backups of the operational service. Records may be retained without a predetermined end date; closing a service request or signing out does not trigger their automatic deletion.
+The absence of an automatic deletion period is not, in itself, a legal basis for retaining personal data indefinitely. Retention must be limited to the period necessary for the specific processing purposes, unless another period is required by law or an applicable agreement with the data subject. Once the purpose has been achieved, the legal basis has ended or a valid request has been granted, the data must be deleted or anonymized in accordance with the procedures and time limits established by law.
+When a deletion request is received, the Company determines which information may be deleted and which must be retained on another legal basis, and informs the applicant. The request must also take backups into account; deleting a record from the live database does not, by itself, mean that every copy is deleted immediately. Legal restrictions on continued retention also apply to backups.
+Session data and saved fields on the device are processed as described in section 5. The retention periods for technical data processed by external services are determined by their applicable terms and the law.
+The user's coordinates are used temporarily to display their position on the open map. No movement history is maintained, and the coordinates are not added to server-side service requests, the activity log or backups of the operational service.
 
-In strict compliance with Google Play Developer Policies and Apple App Store Review Guidelines, we collect only the minimum personal data required to deliver core application functionality.
+  9 Data security
+The application uses authentication, limits available functions according to user permissions, and securely stores passwords and session data. Connections to the official operational service at service.lkds.ru use HTTPS. The security of a connection to another server depends on the selected address and that server's configuration; HTTPS should be used when transmitting credentials.
+Users should restrict access to their devices, keep their passwords confidential and not use other people's work accounts. If unauthorized access is suspected, users should contact their organization's administrator and the Company's support team. Security measures reduce risks but cannot eliminate them entirely.
 
-+-----------------------+----------------------------------+------------------------------------+
-| Data Category         | Data Items Collected             | Purpose & Legal Basis              |
-+-----------------------+----------------------------------+------------------------------------+
-| Account & Credentials | Username/Login, hashed password, | Server authentication, system      |
-|                       | Organization Name, role(s).      | authorization, and access control. |
-|                       |                                  | (Contractual Necessity)            |
-+-----------------------+----------------------------------+------------------------------------+
-| Contact Information   | Mobile phone number (manually    | Enabling direct cellular voice     |
-|                       | pre-assigned by administrator).  | communication between users for    |
-|                       |                                  | task coordination.                 |
-|                       |                                  | (Legitimate Interest)              |
-+-----------------------+----------------------------------+------------------------------------+
-| Ticket & Content Data | Ticket text, status logs, chat   | Creation, processing, workflow     |
-|                       | messages, photos, uploaded files.| tracking, and ticket execution.    |
-|                       |                                  | (Contractual Necessity)            |
-+-----------------------+----------------------------------+------------------------------------+
-| Device Identifiers &  | Push Notification Tokens (FCM /  | Delivering real-time operational   |
-| Push Tokens           | APNs), device model, OS version. | notifications via FCM and APNs.    |
-|                       |                                  | (Legitimate Interest)              |
-+-----------------------+----------------------------------+------------------------------------+
+  10 User rights and requests
+Data subjects have the right to obtain information about processing and access their personal data, request correction of inaccurate information, request blocking or deletion where provided by law, withdraw consent where processing relies on it, and request that processing stop where there are legal grounds to do so. A controller's actions or failure to act may be challenged before Roskomnadzor, the Russian data protection authority, or a court.
+To make a request, write to aaa@lkds.ru with the subject Personal data — LKDS Service, or send a written request to the Company's address in section 2. State what you are requesting and, if known, the organization, server and account login, together with your preferred way to receive a response. Do not send your password. To protect personal data, the Company may request information necessary to verify the applicant's identity or authority.
+Information about processing is provided when an inquiry is made or within 10 working days of receipt of a duly submitted request. Where permitted by law, this period may be extended by no more than 5 working days, with a notice explaining the reasons. Correction, cessation of processing and destruction of data are carried out within the applicable statutory time limits.
+Withdrawing consent does not affect the lawfulness of earlier processing and does not always result in the deletion of every record: processing may continue where another legal basis exists. If some data must be retained, the Company explains the basis for retaining it. Requests concerning work records processed on an organization's behalf are handled with regard to the authority of the relevant controller.
+The current version does not have a dedicated account deletion button. Requests to delete an account and associated personal data can be sent to the Company using the contact details provided. For a work account, users may also contact their organization's administrator. Signing out or uninstalling the application does not replace such a request.
 
+  11 Demonstration access and children's data
+Demonstration sign-in connects the application to a remote service using a shared demonstration account. It also requires network communication; it is not an offline mode without data transmission. Users should not enter real personal data, passwords or their organization's confidential information into the shared demonstration environment.
+The application is intended for professional use and is not directed at children. If the Company becomes aware that a child's data or other excessive information has been entered without justification, that data must be reviewed and deleted where there is no lawful basis for processing it.
 
-3. AUTHENTICATION AND THIRD-PARTY IDENTITY PROVIDERS
-
-3.1. Direct Proprietary Authentication: User authentication is performed directly against our proprietary servers using user credentials (Login, Password) and Organization Name.
-
-3.2. No Third-Party Identity Services: The Application does not integrate or utilize third-party single sign-on (SSO) or social login providers, such as Google Sign-In or Apple Sign-In. User credentials are not shared with or processed by any third-party identity service.
-
-
-4. DEVICE PERMISSIONS REQUESTED
-
-To provide specific functional capabilities, the Application requests runtime permissions from your device operating system:
-
-* Camera (NSCameraUsageDescription / CAMERA):
-  Required to capture real-time photo evidence and attach image files directly to tickets and message threads.
-
-* Photo Library / Storage (NSPhotoLibraryUsageDescription / READ_MEDIA_IMAGES):
-  Required to select and attach existing photos or document files from device storage to tickets.
-
-* Phone / Cellular Calling (CALL_PHONE / System Dialer Integration):
-  Required to initiate direct cellular voice calls to other users using phone numbers provisioned in the system.
-
-* Push Notifications (POST_NOTIFICATIONS / APNs):
-  Required to deliver immediate alerts regarding ticket assignments and status transitions.
-
-Notice on Permissions:
-Permissions are requested at the point of use. You may grant or revoke permissions at any time via your device Operating System Settings. Disabling permissions may affect associated Application features.
-
-
-5. PUSH NOTIFICATION INFRASTRUCTURE
-
-Real-time notifications are delivered using industry-standard infrastructure services:
-- Firebase Cloud Messaging (FCM) for Android devices.
-- Apple Push Notification service (APNs) for iOS devices.
-
-Push alerts inform assigned users when a ticket is delegated to them and notify ticket creators when a ticket status changes (e.g., "In Progress", "Completed", "Rejected").
-
-
-6. CELLULAR PHONE CALLS
-
-6.1. Mobile phone numbers associated with user accounts are provisioned manually by system administrators.
-
-6.2. Phone calls initiated within the Application are routed directly through your mobile device's native cellular carrier network. The Application does not record, intercept, or process audio call contents.
-
-6.3. Calls are subject to standard carrier network charges according to your mobile tariff plan.
-
-
-7. DATA RETENTION, ACCOUNT DELETION, AND DATA ERASURE
-
-7.1. Retention: Personal data is retained for the duration necessary to fulfill the operational purposes set forth in this Policy, or as required by statutory regulations.
-
-7.2. Account & Data Deletion Request (Mandatory Requirement): Users have the right to request the complete deletion of their account and associated personal data. To request account deletion, send an email to aaa@lkds.ru with the subject line "Account Deletion Request". Upon verification, all associated personal data will be permanently deleted or anonymized within 30 days.
-
-
-8. DATA SECURITY AND THIRD-PARTY SHARING
-
-8.1. Security Measures: Data transmission between the Application and our server infrastructure is encrypted using Transport Layer Security (TLS/HTTPS). User passwords are stored securely using strong cryptographic hash functions.
-
-8.2. No Commercial Sharing: We do not sell, license, rent, or trade personal user data to third parties for commercial or advertising purposes.
-
-8.3. Infrastructure Providers: Service infrastructure data may be processed by cloud providers (such as FCM and APNs for notification routing) strictly acting as Data Processors bound by data processing agreements.
-
-
-9. USER RIGHTS
-
-Subject to applicable regulations, you possess the right to access, rectify, or request deletion of your personal data held within our systems by contacting aaa@lkds.ru.
-
-
-10. CHILDREN'S PRIVACY
-
-The Application is intended exclusively for professional/enterprise use and is not directed at individuals under 13 years of age (or 16 in certain jurisdictions). We do not knowingly collect data from children.
-
-
-11. POLICY UPDATES
-
-We reserve the right to modify this Policy at any time. Updated versions will be published with an updated "Effective Date". Continued use of the Application signifies acceptance of the revised Policy.
-
-
---------------------------------------------------
-DATA CONTROLLER CONTACT DETAILS:
-
-LIFT-COMPLEKS DS, OOO
-Vostochnaya St, 25, Krasnoobsk, Novosibirsk Oblast, 630501, Russia
-Email: aaa@lkds.ru
-Official Web Portal: https://lkds.net/
---------------------------------------------------
+  12 Changes to this Policy
+The Company may amend this Policy when application functions, processing arrangements or legal requirements change. Each new version includes an updated date. If a change requires the data subject's separate consent, publishing the new version does not replace obtaining that consent.
+The current version is published on the application's privacy policy page. A copy may be requested at aaa@lkds.ru. Contact details for questions, corrections and deletion of personal data are provided in sections 2 and 10.
